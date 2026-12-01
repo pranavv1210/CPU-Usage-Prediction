@@ -205,27 +205,27 @@
         <form id="predictForm">
             <div class="form-group">
                 <label for="cpu_request">CPU Request (mCores)</label>
-                <input type="number" id="cpu_request" name="cpu_request" required placeholder="e.g. 500">
+                <input type="number" min="0" step="any" id="cpu_request" name="cpu_request" required placeholder="e.g. 500">
             </div>
 
             <div class="form-group">
                 <label for="mem_request">Memory Request (MiB)</label>
-                <input type="number" id="mem_request" name="mem_request" required placeholder="e.g. 512">
+                <input type="number" min="0" step="any" id="mem_request" name="mem_request" required placeholder="e.g. 512">
             </div>
 
             <div class="form-group">
                 <label for="cpu_limit">CPU Limit (mCores)</label>
-                <input type="number" id="cpu_limit" name="cpu_limit" required placeholder="e.g. 1000">
+                <input type="number" min="0" step="any" id="cpu_limit" name="cpu_limit" required placeholder="e.g. 1000">
             </div>
 
             <div class="form-group">
                 <label for="mem_limit">Memory Limit (MiB)</label>
-                <input type="number" id="mem_limit" name="mem_limit" required placeholder="e.g. 1024">
+                <input type="number" min="0" step="any" id="mem_limit" name="mem_limit" required placeholder="e.g. 1024">
             </div>
 
             <div class="form-group">
                 <label for="runtime_minutes">Runtime (Minutes)</label>
-                <input type="number" id="runtime_minutes" name="runtime_minutes" required placeholder="e.g. 60">
+                <input type="number" min="0" step="any" id="runtime_minutes" name="runtime_minutes" required placeholder="e.g. 60">
             </div>
 
             <button type="submit">Predict Usage</button>
