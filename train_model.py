@@ -20,7 +20,7 @@ dependent_variable = 'cpu_usage'
 df = df[independent_variables + [dependent_variable]].copy()
 
 # Drop rows with missing values in the selected columns
-df.dropna(subset=independent_variables, inplace=True)
+df.dropna(subset=independent_variables + [dependent_variable], inplace=True)
 
 # Define features (X) and target (y)
 X = df.drop(columns=[dependent_variable])
