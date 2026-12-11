@@ -53,19 +53,16 @@ Make sure you have **Git** and **Python** installed on your system. It's recomme
 
 This project uses a DVC pipeline to ensure the entire workflow is reproducible.
 
-1.  **Initialize DVC:**
-    ```bash
-    python -m dvc init
-    ```
-2.  **Restore the Dataset:** Since the dataset is versioned with DVC, you need to pull it from the DVC cache.
+1.  **Restore the Dataset:** The repository already contains its DVC configuration (`.dvc/` and `dvc.yaml`), so do not run `dvc init` again. If the configured DVC remote is accessible, retrieve the tracked data with:
     ```bash
     python -m dvc pull
     ```
-3.  **Reproduce the Pipeline:** This single command will run the entire experiment—from data processing to model training and evaluation.
+    If no remote is configured or accessible, place the tracked dataset in the repository root before continuing.
+2.  **Reproduce the Pipeline:** Run the existing pipeline from the repository root:
     ```bash
     python -m dvc repro
     ```
-    This command will execute `train_model.py` and save the trained model and metrics.
+    This executes `train_model.py` and regenerates the model and metrics.
 
 -----
 
