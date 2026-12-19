@@ -80,7 +80,7 @@ The key metrics are:
   * **Root Mean Squared Error (RMSE):** `0.02618`
   * **R-squared ($R^2$):** `0.83211`
 
-The high $R^2$ score indicates that the model is highly effective at explaining the variance in CPU usage.
+**Interpretation note:** These values describe the evaluation run recorded in the repository; they are not a guarantee of performance on unseen workloads. Before using the model for capacity planning, confirm the train/test split and compare against a simple baseline on a separate, representative holdout set. Metrics can change when the dataset or pipeline changes.
 
 -----
 
